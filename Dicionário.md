@@ -1,4 +1,4 @@
-Como, por convenção, escrevemos todo o código em inglês, faz sentido mantermos uma nomenclatura padronizada para todos os termos que utilizamos na aplicação.
+Como, por convenção, escrevemos todo o código em inglês, faz sentido mantermos uma nomenclatura padronizada para todos os termos que utilizamos na aplicação. Abaixo estão dispostas as traduções para todos os termos agrupados de acordo com suas funcionalidades na base de dados: modelos, seus atributos e associações entre eles.
 
 ### Traduções
 
