@@ -1,7 +1,7 @@
-## Instalando o RVM e o Ruby
+### Instalando o RVM e o Ruby
 
-## Instalando o Rails
+### Instalando o Rails
 
-## Instalando o PostgreSQL
+### Instalando o PostgreSQL
 
-## Clonando o projeto
+### Clonando o projeto
